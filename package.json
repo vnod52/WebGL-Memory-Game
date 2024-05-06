@@ -18,6 +18,6 @@
   },
   "dependencies": {
     "babylonjs-gui": "^6.42.0",
-    "babylonjs-loaders": "^6.21.0"
+    "babylonjs-loaders": "^7.5.0"
   }
 }
